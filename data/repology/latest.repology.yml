@@ -104,6 +104,17 @@
     - ldenefle@gmail.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: git-chglog
+  visiblename: git-chglog
+  version: 0.15.4
+  origversion: null
+  status: newest
+  summary: CHANGELOG generator implemented in Go (Golang)
+  maintainers:
+    - ldenefle@gmail.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: git-chglog
   visiblename: git-chglog
