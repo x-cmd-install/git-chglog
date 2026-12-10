@@ -27,11 +27,11 @@
   binname: git-chglog
   visiblename: textproc/git-chglog
   version: 0.15.4
-  origversion: 0.15.4_36
+  origversion: 0.15.4_37
   status: newest
   summary: CHANGELOG generator implemented in Go
   maintainers:
-    - lcook@freebsd.org
+    - ports@freebsd.org
   categories:
     - textproc
 - repo: macports
