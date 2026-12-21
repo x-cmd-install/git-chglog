@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1024,
       "digest": null,
-      "download_count": 6149,
+      "download_count": 6176,
       "created_at": "2023-02-15T07:50:22Z",
       "updated_at": "2023-02-15T07:50:22Z",
       "browser_download_url": "https://github.com/git-chglog/git-chglog/releases/download/v0.15.4/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3622678,
       "digest": null,
-      "download_count": 13153,
+      "download_count": 13177,
       "created_at": "2023-02-15T07:50:17Z",
       "updated_at": "2023-02-15T07:50:18Z",
       "browser_download_url": "https://github.com/git-chglog/git-chglog/releases/download/v0.15.4/git-chglog_0.15.4_darwin_amd64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3482642,
       "digest": null,
-      "download_count": 62084,
+      "download_count": 62108,
       "created_at": "2023-02-15T07:50:17Z",
       "updated_at": "2023-02-15T07:50:18Z",
       "browser_download_url": "https://github.com/git-chglog/git-chglog/releases/download/v0.15.4/git-chglog_0.15.4_darwin_arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 3498406,
       "digest": null,
-      "download_count": 199181,
+      "download_count": 199288,
       "created_at": "2023-02-15T07:50:20Z",
       "updated_at": "2023-02-15T07:50:21Z",
       "browser_download_url": "https://github.com/git-chglog/git-chglog/releases/download/v0.15.4/git-chglog_0.15.4_linux_amd64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 3204913,
       "digest": null,
-      "download_count": 5445,
+      "download_count": 5467,
       "created_at": "2023-02-15T07:50:21Z",
       "updated_at": "2023-02-15T07:50:21Z",
       "browser_download_url": "https://github.com/git-chglog/git-chglog/releases/download/v0.15.4/git-chglog_0.15.4_linux_arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 3315634,
       "digest": null,
-      "download_count": 43,
+      "download_count": 44,
       "created_at": "2023-02-15T07:50:18Z",
       "updated_at": "2023-02-15T07:50:19Z",
       "browser_download_url": "https://github.com/git-chglog/git-chglog/releases/download/v0.15.4/git-chglog_0.15.4_linux_armv6.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 3612055,
       "digest": null,
-      "download_count": 2596,
+      "download_count": 2627,
       "created_at": "2023-02-15T07:50:19Z",
       "updated_at": "2023-02-15T07:50:20Z",
       "browser_download_url": "https://github.com/git-chglog/git-chglog/releases/download/v0.15.4/git-chglog_0.15.4_windows_amd64.zip"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 3314408,
       "digest": null,
-      "download_count": 262,
+      "download_count": 287,
       "created_at": "2023-02-15T07:50:19Z",
       "updated_at": "2023-02-15T07:50:20Z",
       "browser_download_url": "https://github.com/git-chglog/git-chglog/releases/download/v0.15.4/git-chglog_0.15.4_windows_arm64.zip"
