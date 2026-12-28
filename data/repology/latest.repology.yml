@@ -135,3 +135,27 @@
   status: newest
   licenses:
     - MIT
+- repo: vaur
+  srcname: git-chglog
+  binname: git-chglog
+  visiblename: git-chglog
+  version: 0.15.4
+  origversion: 0.15.4-1
+  status: newest
+  summary: git CHANGELOG generator
+  maintainers:
+    - jelly@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: git-chglog-bin
+  binname: git-chglog-bin
+  visiblename: git-chglog-bin
+  version: 0.15.4
+  origversion: 0.15.4-3
+  status: newest
+  summary: git CHANGELOG generator
+  maintainers:
+    - vitaliikuzhdin@aur
+  licenses:
+    - MIT
